@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #f1f5f9;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-weight: 600;
+}
+
+td, th {
+  padding: 12px;
+}
+
+tr:hover {
+  background: #f8fafc;
+}
